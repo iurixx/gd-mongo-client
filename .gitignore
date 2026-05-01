@@ -1,0 +1,52 @@
+# Build artifacts
+.plan/
+bin/
+build/
+.scons/
+*.o
+*.os
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.cbp
+*.layout
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated files
+.sconsign.dblite
+compile_commands.json
+
+# CMake
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+CMakeUserPresets.json
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Env
+.env
+
+# Godot
+.godot/
+godot-cpp/
+*.gdextension~
+*.gd~
+
+# Node versions
+.nvmrc
+node_modules/

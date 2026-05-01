@@ -1,0 +1,18 @@
+[configuration]
+entry_symbol = "mongodb_extension_init"
+compatibility_minimum = "4.6"
+reloadable = false
+
+[libraries]
+linux.debug.x86_64 = "res://bin/mongodb_extension.so"
+linux.release.x86_64 = "res://bin/mongodb_extension.so"
+linux.debug.x86_32 = "res://bin/mongodb_extension.so"
+linux.release.x86_32 = "res://bin/mongodb_extension.so"
+
+macos.debug = "res://bin/mongodb_extension.framework/mongodb_extension"
+macos.release = "res://bin/mongodb_extension.framework/mongodb_extension"
+
+windows.debug.x86_64 = "res://bin/mongodb_extension.dll"
+windows.release.x86_64 = "res://bin/mongodb_extension.dll"
+windows.debug.x86_32 = "res://bin/mongodb_extension.dll"
+windows.release.x86_32 = "res://bin/mongodb_extension.dll"
